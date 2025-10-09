@@ -3,7 +3,7 @@ import React from 'react'
 const About = () => {
   return (
     <div>
-      <h1>About pages</h1>
+      <h1>My name is Rkesh and i am from machavaram</h1>
     </div>
   )
 }

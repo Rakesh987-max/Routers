@@ -1,23 +1,25 @@
 
 import React from 'react'
-import {BrowserRouter,Routes,Route} from 'react-router-dom'
-import Home from './Componets/Home'
-import Contact from './Componets/Contact'
-import About from './Componets/About'
-import Apple from './Componets/Apple'
-
+import {BrowserRouter,Route,Routes} from 'react-router-dom'
+import Contact from './Components/Contact' 
+import About from './Components/About' 
+import Service from './Components/Service' 
+import Home from './Components/Home'
 
 const App = () => {
   return (
+    
     <BrowserRouter>
+    
      <Routes>
-      <Route path='/' element={<Contact/>} > 
-      <Route path='home' element={<Home/>} /> 
-      <Route path='pages' element={<Apple/>} /> 
-      <Route path='about' element={<About/>}/>
-     </Route>
+      <Route path="/" element={<Home/>}>
+        <Route path="about" element={<About/>}/>
+        <Route path="contact" element={<Contact/>}/>
+        <Route path="service" element={<Service/>}/>
+      </Route>
      </Routes>
     </BrowserRouter>
+
   )
 }
 
